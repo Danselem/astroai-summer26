@@ -1,0 +1,33 @@
+# Core scientific stack
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+
+# Deep learning
+torch
+jax
+onnxruntime
+
+# ALeRCE broker client (Part 1 — dataset creation only)
+alerce
+
+# LSDB 
+lsdb
+light-curve
+s3fs
+
+# Hugging Face
+transformers
+huggingface_hub
+
+# Similarity search
+lancedb
+
+# Notebook environment
+notebook
+ipykernel
+
+# Miscellaneous
+tqdm
